@@ -102,6 +102,10 @@ Copy the mod directory (`analog-pedals/` with its `mod.toml` and the built `liba
 `enabled = true` in `mod.toml`. `gt_play` prints `[mods] loaded: ...` at start. Run the in-game check from the
 gran-turismo-decomp checkout: `tools/mod_pedals_check.sh` / `tools/mod_camera_check.sh` / `tools/mod_reset_check.sh` / `tools/mod_rollover_check.sh`.
 
+## HD textures
+
+How to make, test and package an HD texture pack (PPSSPP pack format, Spanish): [TEXTURES.md](TEXTURES.md).
+
 ## Releases
 
 A release is a git tag; CI (`.github/workflows/release.yml`) builds every mod against the pinned `gran-turismo-decomp`
